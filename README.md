@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CodeJitsu
 
-## Getting Started
+*My personal coding playground that somehow became a full-stack project*
 
-First, run the development server:
+So I got tired of paying for LeetCode and decided to build my own version. What started as "just a simple code editor" somehow turned into this monstrosity. It's probably over-engineered, but hey, now I have something to put on my GitHub.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What this thing actually does
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Lets me upload coding problems via JSON files (because I'm too lazy to type them in)
+- Has a code editor that works most of the time
+- Runs Python in the browser (which is as sketchy as it sounds)
+- Includes an "AI assistant" that's really just a 2GB model chugging along in my browser
+- Tracks my progress so I can feel bad about skipping days
+- Generates revision notes that I'll probably never read
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## The tech stack I somehow ended up with
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js** - because React alone wasn't complicated enough
+- **SQLite** - it's just a file, but now it has an ORM
+- **Transformers.js** - so I can run AI models directly in the browser (RIP my RAM)
+- **Pyodide** - Python in the browser, because why not?
+- **Tailwind** - I still don't know all the class names but it looks decent
 
-## Learn More
+## Current status
 
-To learn more about Next.js, take a look at the following resources:
+It mostly works on my machine. The AI takes forever to load the first time, but after that it's... still pretty slow. But it's free, which is the important part. The code execution is janky but functional - don't try to run anything too complex or your browser might give up.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+I'm the only user, which is good because the auth system is "you're already logged in as me."
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Why I built this
 
-## Deploy on Vercel
+Honestly? I was bored, wanted to learn some new tech, and got carried away. Now I have a custom coding platform that exactly matches how I like to practice. Plus it was a good excuse to play with WebAssembly and in-browser AI.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+If you stumble upon this repo, feel free to look around but don't judge too hard - this is my sandbox.
